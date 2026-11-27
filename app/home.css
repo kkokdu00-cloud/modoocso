@@ -1,5 +1,14 @@
+@font-face {
+  font-family: 'SUIT Variable';
+  src: url('/fonts/SUIT-Variable.woff2') format('woff2-variations'), url('/fonts/SUIT-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 
 :root {
+  --font:     'SUIT Variable', 'SUIT', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
   --cream:    #FAF8F3;
   --warm:     #F5F0E8;
   --sand:     #E8E0D0;
@@ -14,10 +23,10 @@
 *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 
-* { font-family: 'Pretendard', -apple-system, sans-serif !important; }
+* { font-family: var(--font) !important; }
 
 body {
-  font-family: 'Pretendard', -apple-system, sans-serif;
+  font-family: var(--font);
   background: var(--cream);
   color: var(--deep);
   overflow-x: hidden;
@@ -44,7 +53,7 @@ nav {
 }
 
 .logo {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:20px;
   color:var(--deep);
   letter-spacing:-0.01em;
@@ -88,7 +97,7 @@ nav {
 
 /* Handwritten accent */
 .hero-handwrite {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size: 18px;
   color:var(--terra);
   letter-spacing:0.02em;
@@ -99,7 +108,7 @@ nav {
 }
 
 .hero h1 {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:clamp(44px, 5.5vw, 72px);
   font-weight:400;
   line-height:1.5;
@@ -190,7 +199,7 @@ nav {
   box-shadow:0 12px 32px rgba(44,32,24,0.25);
 }
 .hero-badge .badge-num {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:32px; font-weight:700;
   color:var(--clay); line-height:1;
   margin-bottom:4px;
@@ -210,7 +219,7 @@ nav {
   box-shadow:0 8px 24px rgba(44,32,24,0.1);
 }
 .hero-badge2 .b2-title {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size: 18px; font-weight:700;
   margin-bottom:4px;
 }
@@ -248,13 +257,13 @@ nav {
 .section { padding:100px 6%; }
 
 .eyebrow {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:17px; color:var(--terra);
   margin-bottom:14px; display:block;
 }
 
 .sec-title {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:clamp(32px, 3.8vw, 54px);
   font-weight:400; line-height:1.5;
   letter-spacing:-0.02em;
@@ -298,7 +307,7 @@ nav {
 }
 .why-img-overlay h3,
 .why-img-overlay h4 {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:21px; color:#fff;
   font-weight:400; margin-bottom:6px;
 }
@@ -332,7 +341,7 @@ nav {
 }
 .why-pt .pt-icon { font-size:22px; margin-bottom:12px; }
 .why-pt h4 {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size: 17px; color:var(--cream);
   margin-bottom:8px; font-weight:400;
 }
@@ -359,7 +368,7 @@ nav {
 }
 .diff-photo-caption {
   margin-top:16px;
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size: 17px; color:var(--terra);
   text-align:center;
 }
@@ -382,12 +391,12 @@ nav {
   margin-bottom:8px;
 }
 .diff-n {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:22px; color:var(--clay);
   width:32px; flex-shrink:0;
 }
 .diff-item h4 {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:18px; font-weight:400;
   color:var(--deep);
 }
@@ -424,13 +433,13 @@ nav {
 .p-step:hover { opacity:1; }
 
 .p-num {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:36px; color:var(--clay);
   line-height:1; flex-shrink:0; width:36px;
 }
 
 .p-step h4 {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:18px; font-weight:400;
   color:var(--deep); margin-bottom:6px;
   padding-top:4px;
@@ -481,12 +490,12 @@ nav {
 
 .blog-body { padding:22px; }
 .blog-tag {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size: 17px; color:var(--terra);
   margin-bottom:6px; display:block;
 }
 .blog-card h3 {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size: 17px; font-weight:400;
   color:var(--deep); line-height:1.6;
   margin-bottom:8px;
@@ -553,7 +562,7 @@ footer {
   margin-bottom:24px;
 }
 .foot-logo {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size:20px; color:var(--cream);
   display:block; margin-bottom:14px;
 }
@@ -563,7 +572,7 @@ footer {
   color:rgba(250,248,243,0.35); font-weight:300;
 }
 .foot-col h5 {
-  font-family:'Pretendard', -apple-system, sans-serif;
+  font-family:var(--font);
   font-size: 18px; color:var(--clay);
   margin-bottom:14px;
 }

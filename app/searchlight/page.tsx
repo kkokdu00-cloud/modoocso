@@ -72,12 +72,12 @@ export default function SearchlightPage() {
     }
 
     #sl-wrap * { box-sizing: border-box; }
-    #sl-wrap * { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif !important; }
+    #sl-wrap * { font-family: var(--font) !important; }
     #sl-wrap {
       margin: 0;
       color: var(--ink);
       background: var(--paper);
-      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      font-family: var(--font);
       word-break: keep-all;
       overflow-x: clip;
     }

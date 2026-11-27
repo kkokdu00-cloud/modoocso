@@ -69,7 +69,7 @@ export default function PartnerPage() {
 }
 
 const css = `
-.pt-root{--paper:#f8f8f6;--ink:#0a0a0a;--accent:#5157f6;--muted:#6b6b6b;--line:#0a0a0a14;background:var(--paper);color:var(--ink);min-height:100vh;font-family:'Gothic A1',"Noto Sans KR","Apple SD Gothic Neo",sans-serif;}
+.pt-root{--paper:#f8f8f6;--ink:#0a0a0a;--accent:#5157f6;--muted:#6b6b6b;--line:#0a0a0a14;background:var(--paper);color:var(--ink);min-height:100vh;font-family:var(--font);}
 .pt-root *{box-sizing:border-box;}
 .pt-nav{border-bottom:1px solid var(--line);padding:1.1rem 4.7vw;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#f8f8f6e6;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);z-index:10;}
 .pt-logo{font-weight:800;font-size:1rem;letter-spacing:-.07em;color:var(--ink);text-decoration:none;}
